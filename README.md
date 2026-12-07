@@ -1,6 +1,6 @@
 ## Hi, I'm Andrea 👋
 
-Full-stack developer with 10+ years building enterprise applications.
+Full-stack developer Enterprise web apps, from UI to cloud.
 
 **Core stack:** C# · ASP.NET Core · Blazor (portfolio) · Angular · Azure · SQL Server
 
